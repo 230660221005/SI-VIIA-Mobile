@@ -68,20 +68,20 @@
       <sub>Mahasiswa</sub>
     </td>
     <td align="center">
-      <a href="https://github.com/ameliaoktaviani">
-        <img src="https://avatars.githubusercontent.com/u/203069235?v=4&s=200" width="100px;" alt="ameliaoktaviani"/><br>
-        <sub><b>ameliaoktaviani</b></sub>
-      </a><br>
-      <sub>230660221127</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
       <a href="https://github.com/230660221010">
         <img src="https://avatars.githubusercontent.com/u/202970202?v=4&s=200" width="100px;" alt="230660221010"/><br>
         <sub><b>Dede Dian Permana</b></sub>
       </a><br>
       <sub>230660221010</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/ameliaoktaviani">
+        <img src="https://avatars.githubusercontent.com/u/203069235?v=4&s=200" width="100px;" alt="ameliaoktaviani"/><br>
+        <sub><b>ameliaoktaviani</b></sub>
+      </a><br>
+      <sub>230660221127</sub>
     </td>
     <td align="center">
       <a href="https://github.com/nisa230660221023">
@@ -130,18 +130,18 @@
       <sub>230660221101</sub>
     </td>
     <td align="center">
-      <a href="https://github.com/230660221026">
-        <img src="https://avatars.githubusercontent.com/u/203064744?v=4&s=200" width="100px;" alt="230660221026"/><br>
-        <sub><b>Wendi Feriyanda</b></sub>
-      </a><br>
-      <sub>230660221026</sub>
-    </td>
-    <td align="center">
       <a href="https://github.com/230660221005">
         <img src="https://avatars.githubusercontent.com/u/203027187?v=4&s=200" width="100px;" alt="230660221005"/><br>
         <sub><b>clara desmiati</b></sub>
       </a><br>
       <sub>230660221005</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/230660221026">
+        <img src="https://avatars.githubusercontent.com/u/203064744?v=4&s=200" width="100px;" alt="230660221026"/><br>
+        <sub><b>Wendi Feriyanda</b></sub>
+      </a><br>
+      <sub>230660221026</sub>
     </td>
   </tr>
   <tr>
@@ -157,7 +157,7 @@
         <img src="https://avatars.githubusercontent.com/u/28897?v=4&s=200" width="100px;" alt="ferry"/><br>
         <sub><b>ferry</b></sub>
       </a><br>
-      <sub>230660221101</sub>
+      <sub>230660221005</sub>
     </td>
   </tr>
 </table>
